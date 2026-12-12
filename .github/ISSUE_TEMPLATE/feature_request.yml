@@ -1,0 +1,25 @@
+name: Solicitud de función
+description: Proponer una mejora, widget o integración nueva para RSDeck
+labels: [enhancement]
+body:
+  - type: textarea
+    id: propuesta
+    attributes:
+      label: ¿Qué te gustaría hacer con RSDeck?
+      description: Describe el problema o caso de uso y cómo debería comportarse en el teléfono y en el PC.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Área principal
+      options:
+        - Widget o plantilla del panel
+        - Agente de escritorio (Windows / Linux / macOS)
+        - Aplicación Android (USB / Wi-Fi / Puente)
+        - Control Deck (audio, macros, OBS, atajos)
+        - Integración externa (IA, domótica, multimedia)
+  - type: textarea
+    id: contexto
+    attributes:
+      label: Detalles adicionales o capturas

@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html {
+    background-color: #030014;
+    color: #f8fafc;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: #030014;
+    overflow-x: hidden;
+    selection-background-color: rgba(168, 85, 247, 0.35);
+  }
+
+  ::selection {
+    background: rgba(168, 85, 247, 0.35);
+    color: #ffffff;
+  }
+}
+
+/* Pinpoint procedural starfield — zero external image assets, crisp on Retina/4K */
+.starfield-far {
+  background-image:
+    radial-gradient(1px 1px at 12% 18%, rgba(255, 255, 255, 0.75) 50%, transparent 100%),
+    radial-gradient(1px 1px at 28% 8%, rgba(216, 180, 254, 0.65) 50%, transparent 100%),
+    radial-gradient(1.2px 1.2px at 46% 22%, rgba(255, 255, 255, 0.8) 50%, transparent 100%),
+    radial-gradient(1px 1px at 64% 11%, rgba(147, 197, 253, 0.7) 50%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 81% 19%, rgba(255, 255, 255, 0.85) 50%, transparent 100%),
+    radial-gradient(1px 1px at 91% 7%, rgba(216, 180, 254, 0.6) 50%, transparent 100%),
+    radial-gradient(1px 1px at 7% 41%, rgba(255, 255, 255, 0.55) 50%, transparent 100%),
+    radial-gradient(1.2px 1.2px at 21% 36%, rgba(147, 197, 253, 0.65) 50%, transparent 100%),
+    radial-gradient(1px 1px at 74% 38%, rgba(255, 255, 255, 0.6) 50%, transparent 100%),
+    radial-gradient(1.3px 1.3px at 93% 34%, rgba(216, 180, 254, 0.75) 50%, transparent 100%),
+    radial-gradient(1px 1px at 15% 66%, rgba(255, 255, 255, 0.45) 50%, transparent 100%),
+    radial-gradient(1px 1px at 85% 62%, rgba(147, 197, 253, 0.5) 50%, transparent 100%);
+  background-size: 100% 100%;
+}
+
+.starfield-near {
+  background-image:
+    radial-gradient(1.5px 1.5px at 18% 14%, rgba(255, 255, 255, 0.9) 50%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 53% 9%, rgba(233, 213, 255, 0.9) 50%, transparent 100%),
+    radial-gradient(1.6px 1.6px at 77% 15%, rgba(191, 219, 254, 0.9) 50%, transparent 100%),
+    radial-gradient(1.3px 1.3px at 36% 29%, rgba(255, 255, 255, 0.75) 50%, transparent 100%),
+    radial-gradient(1.4px 1.4px at 68% 27%, rgba(216, 180, 254, 0.8) 50%, transparent 100%);
+  background-size: 100% 100%;
+}
+
+/* Signature orbital purple-blue horizon arc */
+.orbital-arc {
+  background: radial-gradient(
+    ellipse 72% 48% at 50% 0%,
+    rgba(168, 85, 247, 0.28) 0%,
+    rgba(59, 130, 246, 0.16) 42%,
+    rgba(30, 58, 138, 0.06) 68%,
+    transparent 100%
+  );
+}

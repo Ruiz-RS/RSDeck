@@ -1,0 +1,54 @@
+name: Despliegue Web RSDeck (GitHub Pages)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'web/**'
+      - '.github/workflows/pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  compilar-y-publicar:
+    name: Compilar y publicar Landing Next.js
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+      - name: Configurar Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: 'web/package-lock.json'
+      - name: Configurar GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Instalar dependencias web
+        working-directory: web
+        run: npm ci
+      - name: Exportar sitio estático Next.js + Tailwind CSS
+        working-directory: web
+        env:
+          NEXT_PUBLIC_BASE_PATH: /RSDeck
+        run: |
+          npm run build
+          touch out/.nojekyll
+      - name: Subir artefacto de GitHub Pages
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: web/out
+      - name: Desplegar en GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
