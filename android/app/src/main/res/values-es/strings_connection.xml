@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="conn_title">Conexión Wi-Fi · RSDeck</string>
+    <string name="conn_message">Ordenador: %1$s\nDirecciones del emparejamiento: %2$s\nÚltima encontrada en esta red: %3$s\nConectado por: %4$s\n\nSi la PC cambió de IP o quieres pegar un nuevo enlace rsdeck://pair, escríbelo abajo o pulsa Buscar en este Wi-Fi.</string>
+    <string name="conn_hint">p. ej., 192.168.1.105 o rsdeck://pair?...</string>
+    <string name="conn_none">ninguna</string>
+    <string name="conn_route_none">sin conexión</string>
+    <string name="conn_save">Guardar</string>
+    <string name="conn_search">Buscar en este Wi-Fi</string>
+    <string name="conn_saved">Guardado. Conectando…</string>
+    <string name="conn_invalid">No válido: usa direcciones IP, nombres de host o un enlace rsdeck://pair.</string>
+    <string name="conn_searching">Buscando tu PC con RSDeck en este Wi-Fi…</string>
+    <string name="conn_found">PC encontrada en %1$s</string>
+    <string name="conn_not_found">No se encontró la PC en este Wi-Fi. Verifica que RSDeck esté abierto con el Wi-Fi y el Firewall permitidos.</string>
+    <string name="conn_not_paired">Este teléfono aún no está vinculado. Conéctalo una vez por USB, escanea el QR en RSDeck (Wi-Fi &amp; Tailscale), o pega abajo el enlace rsdeck://pair copiado desde tu PC:</string>
+    <string name="conn_auto">Buscar automáticamente si cambia la IP de la PC</string>
+    <string name="conn_auto_hint">Verifica en segundo plano la huella TLS de tu PC en la subred local cuando cambia su IP por DHCP (activado por defecto en redes domésticas; desactívalo en redes corporativas).</string>
+</resources>
